@@ -4,7 +4,7 @@
 
 # OpenTest
 
-OpenTest is a modular ecosystem for laboratory optical-module testing. Its repositories deliberately separate reusable business services, identity and authorization, diagnostics, package and deployment delivery, instrument integration, optical-path design, read-only transceiver interpretation and its CMIS read/write access package, a CMIS desktop analyzer, deterministic measurement algorithms, the frozen test-case contract SDK, the results domain and its event contracts, the server-side test control plane, the on-bench test runner, the operator shell, and MES integration adapters, around governance, standards, skills, and brand assets.
+OpenTest is a modular ecosystem for laboratory optical-module testing. Its repositories deliberately separate reusable business services, identity and authorization, diagnostics, package and deployment delivery, instrument integration and its driver-facing MCP host, optical-path design, read-only transceiver interpretation and its CMIS read/write access package, a CMIS desktop analyzer, deterministic measurement algorithms, the frozen test-case contract SDK, the results domain and its event contracts, the server-side test control plane, the on-bench test runner, the operator shell, MES integration adapters, and a conversational labs runner, around governance, standards, skills, and brand assets.
 
 It is not a monorepo. Each project owns its source code, releases, architecture decisions, risks, and detailed design documents. Identity, control, delivery, diagnostics, execution, and results are owned by focused services.
 
@@ -17,7 +17,7 @@ responsibilities.
 ```mermaid
 flowchart TB
     GOV["Governance & assets<br/>architecture · standards · skills · brand"]
-    LABS["Labs<br/>test.demo · copilot"]
+    LABS["Labs<br/>test.demo · test.benchpilot"]
 
     ID["Identity<br/>OIDC"]
     DIAG["Diagnostics<br/>ErrorCatalog"]
@@ -27,6 +27,7 @@ flowchart TB
     RUNNER["Test Runner<br/>Execution & final pass/fail"]
     RESULTS["Results<br/>Events & persistence"]
     INSTRUMENTS["Instruments<br/>Drivers & devices"]
+    IHOST["Instruments Host<br/>MCP bridge"]
     OPTICS["Optics.*<br/>Path · Transceiver · CMIS"]
     ALGORITHMS["Algorithms<br/>Pure calculation"]
     SDK["Test SDK<br/>Case.Contracts"]
@@ -36,6 +37,7 @@ flowchart TB
     DELIVERY -->|release lookup| CONTROL
     CONTROL -->|Runner.Contracts| RUNNER
     INSTRUMENTS -. device control .-> RUNNER
+    IHOST -. mounts drivers .-> INSTRUMENTS
     OPTICS -. snapshots .-> RUNNER
     ALGORITHMS -. evidence .-> RUNNER
     RUNNER -->|result events| RESULTS
@@ -51,11 +53,11 @@ flowchart TB
     class GOV gov;
     class LABS labs;
     class ID,DIAG,DELIVERY platform;
-    class INSTRUMENTS,OPTICS,ALGORITHMS measure;
+    class INSTRUMENTS,IHOST,OPTICS,ALGORITHMS measure;
     class STUDIO,CONTROL,RUNNER,RESULTS,SDK,MES test;
 ```
 
-Governance and Labs are context groups; the arrows show the runtime contract flow. They express integration through published packages and stable contracts, not source-code coupling. Domain projects publish focused capabilities. The Test Control plane owns test plans, recipes, Bench/TestCell configuration, admission, and run summaries, and references Delivery releases instead of duplicating package lifecycle. Delivery owns package registration, immutable releases, artifact content, managed hosts, and deployment batches. The Runner owns on-bench execution: it consumes versioned bench snapshots offline-first, resolves the package from Delivery, replays run results through a file outbox, and writes results into the Results domain. Studio composes Control, Delivery, Diagnostics, Results, and Identity through their application contracts and HTTP APIs. Final pass/fail sequencing remains with the Runner.
+Governance and Labs are context groups; the arrows show the runtime contract flow. They express integration through published packages and stable contracts, not source-code coupling. Domain projects publish focused capabilities. The Test Control plane owns test plans, recipes, Bench/TestCell configuration, admission, and run summaries, and references Delivery releases instead of duplicating package lifecycle. Delivery owns package registration, immutable releases, artifact content, managed hosts, and deployment batches. The Runner owns on-bench execution: it consumes versioned bench snapshots offline-first, resolves the package from Delivery, replays run results through a file outbox, and writes results into the Results domain. Studio composes Control, Delivery, Diagnostics, Results, and Identity through their application contracts and HTTP APIs. Final pass/fail sequencing remains with the Runner. Instruments publishes driver packages and a shared-lab host; OpenTest.Instruments.Host mounts those drivers locally and exposes them to coding agents over MCP, with human write approval and audit, and no public network listener.
 
 ## Repositories
 
@@ -66,10 +68,11 @@ Governance and Labs are context groups; the arrows show the runtime contract flo
 | [OpenTest.Identity](https://github.com/OpenTest-Labs/opentest.identity) | Independently deployed ABP identity and authorization service: users, roles, permissions, OpenID Connect, and account administration. | It owns authentication and authorization data; it does not own test-control, bench, instrument, delivery, or test-execution data. |
 | [OpenTest.Diagnostics](https://github.com/OpenTest-Labs/opentest.diagnostics) | Independent diagnostics services, currently ErrorCatalog definitions, resolution rules, publications, snapshots, and candidate governance. | It owns diagnostics data and APIs; Studio hosts the user experience, while Control and Runner consume its contracts or snapshots. |
 | [OpenTest.Delivery](https://github.com/OpenTest-Labs/opentest.delivery) | Package registration and immutable releases, artifact content and SHA-256 integrity, API snapshots, package documentation intelligence, managed hosts and Agent heartbeats, deployment batches, target results, and rollback facts. | It owns package, artifact, and host lifecycle; Control keeps only a Delivery release reference and does not copy those aggregates. |
-| [OpenTest.Instruments](https://github.com/OpenTest-Labs/opentest.instruments) | Instrument contracts, Windows-capable drivers, and shared-lab instrument hosting. | It does not own product test logic or measurement-result interpretation. |
+| [OpenTest.Instruments](https://github.com/OpenTest-Labs/opentest.instruments) | Independent .NET 10 instrument driver packages, a shared device runtime, and a Windows Share Host that publishes shared instruments over the lab network. | It does not own product test logic, measurement-result interpretation, agent tooling, or the approval and audit surface of the instrument host. |
+| [OpenTest.Instruments.Host](https://github.com/OpenTest-Labs/opentest.instruments.host) | Local-only WPF desktop host that mounts Instruments drivers and exposes them to coding agents through an MCP stdio bridge, with write authorization, time-boxed grants, approval cards, and a daily JSONL audit trail. | It is a local host, not a driver or domain owner: it adds no public network listener or OAuth and defers driver behavior to `OpenTest.Instruments`. |
 | [OpenTest.Optics.Path](https://github.com/OpenTest-Labs/opentest.optics.path) | Versioned optical topology contracts, route validation, path plans, and the offline designer. | It does not bind logical paths to physical drivers or perform calibrated measurements. |
 | [OpenTest.Optics.Transceiver](https://github.com/OpenTest-Labs/opentest.optics.transceiver) | Standards-oriented, transport-independent interpretation of pluggable transceiver module memory (SFF-8472 and CMIS): identity, monitoring, thresholds, alarms, applications, and datapaths as immutable read-only snapshots with stable diagnostics. It also publishes the `OpenTest.Optics.Transceiver.Cmis` read/write access package used by host tools. | It does not own physical I2C/USB adapters, the desktop shell, instrument sessions, firmware, product limits, or final pass/fail. |
-| [OpenTest Optics CMIS Analyzer](https://github.com/OpenTest-Labs/opentest.optics.cmis) | Windows desktop tool for CMIS 5.2/5.3 optical modules: register and CDB editing, monitoring, VDM diagnostics, read-only snapshots, and the transparent-serial, IICHIB/CH347, and simulated I2C adapters. | It does not own CMIS protocol semantics or decoding, which come from the `OpenTest.Optics.Transceiver.Cmis` package. |
+| [OpenTest Optics CMIS Analyzer](https://github.com/OpenTest-Labs/opentest.optics.cmis) | Windows desktop tool for CMIS 4.0/5.1/5.2/5.3 optical modules: register and CDB editing, monitoring, VDM diagnostics, read-only snapshots, and the transparent-serial, IICHIB/CH347, and simulated I2C adapters. | It does not own CMIS protocol semantics or decoding, which come from the `OpenTest.Optics.Transceiver.Cmis` package. |
 | [OpenTest.Algorithms](https://github.com/OpenTest-Labs/opentest.algorithms) | Pure, reproducible calculations, fitting, evidence, and diagnostics for completed measurement data. | It does not acquire data, parse device exports, control instruments, or decide product pass/fail. |
 | [OpenTest.Test.Sdk](https://github.com/OpenTest-Labs/opentest.test.sdk) | Source of truth for the single public contract package `OpenTest.Test.Case.Contracts` (1.0.0) shared by test cases and hosts, with an enforced API lock and migration documentation. | It publishes contracts only: no engine implementation, runtime, persistence, or drivers. |
 | [OpenTest.Test.Results](https://github.com/OpenTest-Labs/opentest.test.results) | Single owner of the Results domain: the `schemaVersion = 2` event envelope, serializer, JCS hashing, validation, the reviewed API lock, ingestion, query, Excel export, EF Core persistence, migrations, CLI, and golden fixtures. Publishes `OpenTest.Test.Results.Contracts` and the Results application contracts. | It owns the result domain, wire contract, and persistence; it does not execute tests, drive instruments, or decide product pass/fail. |
@@ -92,7 +95,18 @@ Governance and Labs are context groups; the arrows show the runtime contract flo
 | Repository | Responsibility | Deliberate boundary |
 | --- | --- | --- |
 | [opentest.test.demo](https://github.com/OpenTest-Labs/opentest.test.demo) | Executable, readable examples for every public surface of `OpenTest.Test.Case.Contracts`, organized one test case per file with a hand-written fake harness and a generated coverage map. | It runs without a runner, host, instrument, or database; it is not a build or runtime dependency of any project. |
-| [opentest.copilot](https://github.com/OpenTest-Labs/opentest.copilot) | Experimental conversational desktop device runner: an LLM drives Instruments through function calling with confirmation cards and full auditing, and approved operations crystallize into editable, deterministically replayable JSON flows. | It is a labs experiment consuming published packages; it does not change the driver stack. |
+| [opentest.test.benchpilot](https://github.com/OpenTest-Labs/opentest.test.benchpilot) | Experimental conversational desktop runner for laboratory instruments: an LLM creates and operates Instruments through function calling, successful device operations crystallize into editable JSON flows that replay deterministically without an LLM, and the app adds workflow-graph editing, run history, localization, and PDF export. | It is a labs experiment consuming published packages; it does not modify the driver stack and stays outside the delivery mainline until its promotion criteria are met. |
+
+## Retired repositories
+
+The following repositories are archived and no longer part of the active ecosystem:
+
+| Repository | Former role |
+| --- | --- |
+| [opentest.foundation](https://github.com/OpenTest-Labs/opentest.foundation) | The original all-in-one implementation; its capabilities were extracted into the focused repositories above. |
+| [opentest.test.storage](https://github.com/OpenTest-Labs/opentest.test.storage) | Pre-Results sharded test-data storage adapters; persistence now belongs to Results. |
+| [opentest.crypto](https://github.com/OpenTest-Labs/opentest.crypto) | AES-256-CBC connection-string encryption helpers and a WPF utility. |
+| [opentest.test.bench](https://github.com/OpenTest-Labs/opentest.test.bench) | Frozen legacy Test Bench code retained only for historical 1.0.1 package references. |
 
 ## Tooling direction
 
