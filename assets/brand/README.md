@@ -30,8 +30,13 @@ use one copy of the same artwork.
 
 ## Licence
 
-These assets are released under the MIT licence, Copyright (c) 2026 OpenTest
-Labs; the full text is in [`LICENSE`](./LICENSE). Reuse, modification, and
-redistribution are permitted under that licence while the copyright notice is
-retained. The locked-glyph rule above still describes the OpenTest mark itself:
-keep the glyph unaltered when the artwork is presented as the OpenTest identity.
+These assets are released under the MIT licence, Copyright (c) 2026 Xin.Pu; the
+full text is in [`LICENSE`](./LICENSE). Reuse, modification, and redistribution
+are permitted under that licence while the copyright notice is retained.
+
+The MIT licence does not grant any right to use the OpenTest name, the OpenTest
+Labs organization name, or the OpenTest glyph as a trademark or service mark,
+and it does not grant any right to imply endorsement by OpenTest Labs or by the
+project's maintainers. The locked-glyph rule above still describes the mark
+itself: keep the glyph unaltered when the artwork is presented as the OpenTest
+identity.
