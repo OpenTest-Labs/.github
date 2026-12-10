@@ -24,13 +24,13 @@ The organization-profile diagram follows the OpenTest architecture-diagram stand
 
 The same layout data produces the 1600 × 900 source pages and the 3200 × 1800 PNG exports; the editable sources are maintained internally.
 
-Each route composes published contracts rather than another repository's source. Route A runs plan → execute → record on the bench and remains the only route with final pass/fail authority. Route B turns conversation into a deterministic workflow, packages it as an immutable `.bpkg`, and executes it from a canonical TestPlan shape; it stays in `labs/` until promoted. Route C mounts the same Instruments drivers in a local host and exposes them to coding agents over MCP, with approvals, time-boxed grants, and audit.
+Each route composes published contracts rather than another repository's source. Route A runs plan → execute → record on the bench and remains the only route with final pass/fail authority. Route B turns conversation into a deterministic workflow, packages it as an immutable `.bpkg`, and executes it from a canonical TestPlan shape; it stays outside the delivery mainline until promoted. Route C mounts the same Instruments drivers in a local host and exposes them to coding agents over MCP, with approvals, time-boxed grants, and audit.
 
 ### How the routes stay separate
 
 - **One domain owner per concept.** Route B consumes the same Instrument, Algorithm, and SDK contracts as Route A. It does not create a second owner for plans, results, or product disposition.
 - **AITesting is not a control plane.** It reads the canonical TestPlan shape published by Test Control, binds cases to frozen workflows, and reports execution and specification results. It does not replace plan authoring, admission, or run summaries.
-- **BenchPilot is an authoring and replay experiment.** Conversation produces an editable flow; replay does not require an LLM. It stays in `labs/` until its promotion criteria are met.
+- **BenchPilot is an authoring and replay experiment.** Conversation produces an editable flow; replay does not require an LLM. It stays outside the delivery mainline until its promotion criteria are met.
 - **Instruments Host adds no driver semantics.** It mounts `OpenTest.Instruments` drivers, keeps a local-only listener by default, and requires explicit write approval with time-boxed grants and a JSONL audit trail.
 - **The mainline keeps final authority.** Final pass/fail sequencing, result persistence, package lifecycle, and deployment remain with Test Runner, Results, Delivery, and Control respectively.
 
@@ -66,18 +66,17 @@ Planning is tracked per route and per repository; the table states direction, no
 
 ### Promotion criteria for the workflow route
 
-A labs route moves into `code/` only after its repository-level criteria are met and the cross-project boundary is reviewed in the organization architecture repository (`opentest.architecture`). BenchPilot currently requires: a stable full chain with a physical instrument for at least two weeks, operational capability filtering and token-budget measurement, a converged override list from real misclassification review, maintained standards reference and CI gates, and a recheck of naming and Runner contract boundaries.
+A labs route joins the delivery mainline only after its repository-level criteria are met and the cross-project boundary is reviewed in the organization architecture repository (`opentest.architecture`). BenchPilot currently requires: a stable full chain with a physical instrument for at least two weeks, operational capability filtering and token-budget measurement, a converged override list from real misclassification review, a maintained standards reference with quality gates, and a recheck of naming and Runner contract boundaries.
 
 ## Repositories
 
-Every capability described above is its own repository with one domain owner. Only these two are public today:
+Every capability described above is its own repository with one domain owner. The organization's public entry point is:
 
 | Public repository | What it holds |
 | --- | --- |
-| [`.github`](https://github.com/OpenTest-Labs/.github) | Organization-level files: this profile, the organization's community health files, and its repository templates. |
-| [`opentest.brand`](https://github.com/OpenTest-Labs/opentest.brand) | Brand identity and visual assets: the locked glyph, production size sets, application icons, and usage guidance. |
+| [`.github`](https://github.com/OpenTest-Labs/.github) | The organization profile, the organization's community health files, its repository templates, and the public brand assets — icon masters, production size sets, and device category icons — in [`assets/brand/`](https://github.com/OpenTest-Labs/.github/tree/master/assets/brand). |
 
-The rest of the ecosystem is private at this stage. It follows the same three-route structure, and each repository documents its own responsibilities and deliberate boundaries:
+Everything else in the ecosystem is private at this stage. It follows the same three-route structure, and each repository documents its own responsibilities and deliberate boundaries:
 
 - **Route A · delivery mainline:** Identity, Diagnostics, Delivery, Instruments, Optics Path, Optics Transceiver and the CMIS analyzer, Algorithms, the Test Case SDK, Results, Control, Runner, Studio, and MES.
 - **Route B · conversational and plan-driven testing:** BenchPilot, Test Workflow, and AITesting, with the executable test-case demo set.
@@ -110,7 +109,7 @@ These are planning directions, not released components. Their detailed scope, im
 - Decisions that affect more than one repository belong in `opentest.architecture`.
 - Shared engineering rules live in the versioned `opentest.standards` knowledge base; each maintained repository pins its adopted revision in `docs/standards-reference.md` and records any approved project-specific deviation in its ledger.
 - A cross-project capability should depend on published contracts or stable interfaces, not another repository's internal implementation details.
-- A labs route does not become a delivery route by usage; it moves to `code/` only through its promotion criteria and a reviewed boundary update in `opentest.architecture`.
+- A labs route does not become a delivery route by usage; it joins the delivery mainline only through its promotion criteria and a reviewed boundary update in `opentest.architecture`.
 - Workspace layout and repository naming follow `opentest.standards` ADR-0001; published package identity rules follow ADR-0002 and ADR-0003.
 
 ## Brand
