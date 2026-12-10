@@ -33,10 +33,19 @@ path is only read in this repository's context.
 
 ## Organization-level files
 
-Community health files that should apply to every repository in the
-organization — for example `CONTRIBUTING.md`, `SECURITY.md`, and issue and
-pull-request templates under `.github/` — belong in this repository so that each
-repository inherits them. None are published yet.
+Community health files that apply to every repository in the organization
+belong in this repository so that each repository inherits them.
+
+| File | Status |
+| --- | --- |
+| [`LICENSE`](./LICENSE) | Published: MIT. Repositories that do not carry their own licence inherit this one. |
+| [`SECURITY.md`](./SECURITY.md) | Published: the default security policy, and the private vulnerability reporting channel. |
+| `CONTRIBUTING.md` | Not published yet. |
+| `.github/ISSUE_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md` | Not published yet. |
+
+Each published file is organization-level: it is written to hold for every
+repository that does not define its own, so it states no project-specific
+scope, version, or internal practice.
 
 ## Brand
 
