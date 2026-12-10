@@ -39,7 +39,7 @@ belong in this repository so that each repository inherits them.
 | File | Status |
 | --- | --- |
 | [`LICENSE`](./LICENSE) | Published: MIT. Repositories that do not carry their own licence inherit this one. |
-| [`SECURITY.md`](./SECURITY.md) | Published: the default security policy, and the private vulnerability reporting channel. |
+| [`SECURITY.md`](./SECURITY.md) | Published: the default security policy, the private vulnerability reporting channel, and a security contact address. |
 | `CONTRIBUTING.md` | Not published yet. |
 | `.github/ISSUE_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md` | Not published yet. |
 

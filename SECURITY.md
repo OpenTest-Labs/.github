@@ -15,6 +15,9 @@ discussion or pull request.
 - If that option is not available on the affected repository, open the same
   form on any OpenTest-Labs repository that offers it, and name the affected
   repository in the report.
+- The security contact address is **<pu.xin@outlook.com>** for anything that
+  cannot go through the private form. Do not put credentials, tokens, or
+  customer data in a first message.
 - Include what you ran, the version or commit, the reproduction path, and the
   impact you observed.
 
