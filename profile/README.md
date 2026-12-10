@@ -10,9 +10,9 @@ The ecosystem currently advances through three routes that share one foundation 
 
 | Route | Purpose | Repositories | Status |
 | --- | --- | --- | --- |
-| **A · Delivery mainline** | The production path: plan on the server, execute on the bench, record results, control packages and hosts. | Test Control, Test Runner, Test Results, Studio, Delivery, Identity, Diagnostics, MES | Active. Authentication and run writeback are proven end to end on the demo bench; deployment and CI hardening continue. |
-| **B · Conversational and plan-driven testing** | An LLM-led authoring and execution route: conversation becomes a deterministic workflow, and workflows are driven by canonical TestPlans. | BenchPilot, Test Workflow, AITesting | Labs. BenchPilot passed its first acceptance stage on the documented read-only device path; AITesting validates plan phases and package execution against a fake device. |
-| **C · Instrument host** | Let coding agents mount, inspect, and safely operate real instruments through MCP while a human keeps approvals and audit. | Instruments, Instruments Host | Active local tool. MSI, MCP bridge, grants, and audit exist; remote aggregation is opt-in. |
+| **A · Delivery mainline** | The production path: plan on the server, execute on the bench, record results, control packages and hosts. | Test Control, Test Runner, Test Results, Studio, Delivery, Identity, Diagnostics, MES | Active. Authentication and run writeback work end to end on a demonstration bench; hardening continues. |
+| **B · Conversational and plan-driven testing** | An LLM-led authoring and execution route: conversation becomes a deterministic workflow, and workflows are driven by canonical TestPlans. | BenchPilot, Test Workflow, AITesting | Labs. BenchPilot follows its documented read-only device path; AITesting validates plan phases and package execution against a simulated device. |
+| **C · Instrument host** | Let coding agents mount, inspect, and safely operate real instruments through MCP while a human keeps approvals and audit. | Instruments, Instruments Host | Active local tool. Installer, MCP bridge, grants, and audit are in place; remote aggregation is opt-in. |
 
 It is not a monorepo. Each project owns its source code, releases, architecture decisions, risks, and detailed design documents. Identity, control, delivery, diagnostics, execution, and results are owned by focused services.
 
@@ -46,7 +46,7 @@ The ecosystem moved from one all-in-one implementation to focused, contract-vers
 
 | Stage | What changed | Evidence |
 | --- | --- | --- |
-| Foundation era | A single implementation mixed platform services, device access, and test execution. | `opentest.foundation`, now archived. |
+| Foundation era | A single implementation mixed platform services, device access, and test execution. | Superseded; its capabilities were extracted into the focused repositories. |
 | Domain split (2026-10) | Capabilities were extracted into focused repositories with explicit ownership and published contracts; source sharing was replaced by package versioning, and the test-case authoring surface froze at `OpenTest.Test.Case.Contracts` 1.0.0. | ADR-0002, ADR-0003, ADR-0004; ecosystem boundaries; enforced API lock. |
 | Test platform pair (2026-10 → 2026-11) | Test Control became the server-side authority for plans, recipes, Bench/TestCell, and admission; Test Runner became the on-bench executor and final decision point; Results, Delivery, and Studio took their own domains. | ADR-0003, ADR-0005; Control `Runner.Contracts`; Runner package loader and outbox. |
 | Agent era (2026-11) | Instruments Host exposed drivers to coding agents over MCP; BenchPilot, Test Workflow, and AITesting split conversational authoring from the shared deterministic workflow kernel. | Instruments Host approvals, grants, audit, MSI; Workflow kernel and `.bpkg`; AITesting plan phases. |
@@ -60,8 +60,8 @@ Planning is tracked per route and per repository; the table states direction, no
 
 | Horizon | Route A · mainline | Route B · workflow | Route C · instrument host |
 | --- | --- | --- | --- |
-| **Now** | Merge and CI-gate the Runner cockpit branch; wire Runner result delivery to the authenticated Results submission API; rebuild and verify the Docker deployment; add Diagnostics to the end-to-end harness. | Keep the BenchPilot device loop stable on physical hardware; measure token budget and capability filtering; finish run-history and audit browsing; continue AITesting plan and `.bpkg` conformance. | Harden the local approval, grant, and audit surface; keep the MSI and agent configuration wizard current; validate read-only sampling and I2C diagnostics. |
-| **Next** | Extend permission grants to role and tenant providers; browser-verified Studio management flows; Results authentication on read APIs; deployment evidence on every release. | Publish Test Workflow packages to the organization feed with pinned versions; finish the shared skill and procedure surface; complete the promotion checklist for `code/`. | Optional remote aggregation across hosts with device-side grants; clearer diagnostics for agent-facing tool schemas. |
+| **Now** | Complete run creation and result writeback through the authenticated Results submission API, and cover Diagnostics in the end-to-end bench harness. | Keep the BenchPilot device loop stable on physical hardware; measure token budget and capability filtering; finish run-history and audit browsing; continue plan and package conformance in AITesting. | Harden the local approval, grant, and audit surface; keep the installer and agent configuration wizard current; validate read-only sampling and I2C diagnostics. |
+| **Next** | Extend permission grants to role and tenant providers; browser-verified Studio management flows; Results authentication on read APIs; auditable deployment records for each release. | Publish workflow packages to the organization package feed with pinned versions; finish the shared skill and procedure surface; complete the route's promotion checklist. | Optional remote aggregation across hosts with device-side grants; clearer diagnostics for agent-facing tool schemas. |
 | **Later** | A single composed execution pipeline where the Runner may embed the workflow kernel while retaining final pass/fail and result ownership. | Promote the workflow route into delivery, with the Runner as the composing host and Control as the plan source of truth. | Wider lab rollout of the host as the standard driver-development and agent-operation surface. |
 
 ### Promotion criteria for the workflow route
@@ -83,10 +83,6 @@ The rest of the ecosystem is private at this stage. It follows the same three-ro
 - **Route B · conversational and plan-driven testing:** BenchPilot, Test Workflow, and AITesting, with the executable test-case demo set.
 - **Route C · instrument host:** the Instruments Host application, which mounts the Instruments drivers.
 - **Governance, knowledge, and assets:** the architecture repository, the standards knowledge base, and the shared development skills.
-
-## Retired repositories
-
-Earlier implementations were consolidated into the repositories above: the original all-in-one implementation, the pre-Results storage adapters, the connection-string encryption helpers, and the frozen legacy test bench. They are archived and no longer part of the active ecosystem.
 
 ## Tooling direction
 
