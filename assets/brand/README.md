@@ -27,3 +27,11 @@ use one copy of the same artwork.
   and the status dot only.
 - Device category icons are drawn at 24 × 24 with `currentColor`; colour comes
   from the host application's theme.
+
+## Licence
+
+These assets are released under the MIT licence, Copyright (c) 2026 OpenTest
+Labs; the full text is in [`LICENSE`](./LICENSE). Reuse, modification, and
+redistribution are permitted under that licence while the copyright notice is
+retained. The locked-glyph rule above still describes the OpenTest mark itself:
+keep the glyph unaltered when the artwork is presented as the OpenTest identity.

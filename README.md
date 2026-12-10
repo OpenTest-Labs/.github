@@ -53,8 +53,10 @@ scope, version, or internal practice.
 ## Brand
 
 The OpenTest glyph is locked: do not alter its shapes, proportions, or the red
-status dot. Asset masters, size sets, and usage guidance live in
-[opentest.brand](https://github.com/OpenTest-Labs/opentest.brand).
+status dot. The public brand assets — icon masters, production size sets, and
+device category icons — live in [`assets/brand/`](./assets/brand/) and are
+released under the MIT licence, Copyright (c) 2026 OpenTest Labs. The
+organization's own [`LICENSE`](./LICENSE) covers this repository's text.
 
 ## Ecosystem
 
