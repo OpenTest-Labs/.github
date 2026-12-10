@@ -12,6 +12,7 @@ library, or service repository.
 | [`profile/README.md`](./profile/README.md) | The organization profile page: <https://github.com/OpenTest-Labs> |
 | `README.md` (this file) | This repository's own landing page: <https://github.com/OpenTest-Labs/.github> |
 | [`profile/assets/`](./profile/assets/) | Images referenced by the organization profile |
+| [`assets/brand/`](./assets/brand/) | Public brand assets: icon masters, production size sets, and the device category line icons |
 
 Only files under `profile/` are published on the organization page; every other
 path is only read in this repository's context.
@@ -25,7 +26,9 @@ path is only read in this repository's context.
 - Keep this root README about the repository itself. Ecosystem content belongs
   in `profile/README.md`, so that it is written and reviewed only once.
 - Reference images with paths relative to `profile/`, for example
-  `./assets/opentest-brand-loop-256.png`.
+  `./assets/opentest-org-three-routes.png`. An image that lives outside
+  `profile/` is referenced by its full raw URL so the organization page always
+  renders it.
 - The organization profile is public. Do not add product secrets, private
   hostnames, or unreleased customer information.
 - Product source code, releases, and deployment assets never belong here; every

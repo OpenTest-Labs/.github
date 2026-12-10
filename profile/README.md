@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/opentest-brand-loop-256.png" width="144" alt="OpenTest brand test-loop icon" />
+  <img src="https://raw.githubusercontent.com/OpenTest-Labs/.github/master/assets/brand/logos/brand-loop/opentest-brand-loop-256.png" width="144" alt="OpenTest brand test-loop icon" />
 </p>
 
 # OpenTest
@@ -115,4 +115,4 @@ These are planning directions, not released components. Their detailed scope, im
 
 ## Brand
 
-The OpenTest glyph is locked: do not alter its shapes, proportions, or red status dot. Production assets and usage guidance live in [opentest.brand](https://github.com/OpenTest-Labs/opentest.brand).
+The OpenTest glyph is locked: do not alter its shapes, proportions, or red status dot. Production assets live in [`assets/brand/`](https://github.com/OpenTest-Labs/.github/tree/master/assets/brand).
