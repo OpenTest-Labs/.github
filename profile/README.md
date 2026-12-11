@@ -70,17 +70,11 @@ A labs route joins the delivery mainline only after its repository-level criteri
 
 ## Repositories
 
-Every capability described above is its own repository with one domain owner. The organization's public entry point is `.github`; these repositories are also public today:
+Every capability described above is its own repository with one domain owner. The organization's public entry point is:
 
 | Public repository | What it holds |
 | --- | --- |
 | [`.github`](https://github.com/OpenTest-Labs/.github) | The organization profile, the organization's community health files, its repository templates, and the public brand assets — icon masters, production size sets, and device category icons — in [`assets/brand/`](https://github.com/OpenTest-Labs/.github/tree/master/assets/brand). |
-| [`opentest.architecture`](https://github.com/OpenTest-Labs/opentest.architecture) | Organization-level architecture: ecosystem boundaries, cross-project engineering rules, key decisions, and the delivery roadmap. |
-| [`opentest.identity`](https://github.com/OpenTest-Labs/opentest.identity) | Identity and authorization service: users, roles, permissions, and OpenID Connect. |
-| [`opentest.delivery`](https://github.com/OpenTest-Labs/opentest.delivery) | Package registration and immutable releases, artifact integrity, managed hosts, and deployment batches. |
-| [`opentest.test.control`](https://github.com/OpenTest-Labs/opentest.test.control) | Server-side test control plane: test plans, recipe releases, bench configuration, and admission. |
-| [`opentest.test.results`](https://github.com/OpenTest-Labs/opentest.test.results) | The results domain: run-result contracts, persistence, query, and export. |
-| [`opentest.test.studio`](https://github.com/OpenTest-Labs/opentest.test.studio) | The operator shell that composes Control, Delivery, Diagnostics, Results, and Identity. |
 
 The rest of the ecosystem is private at this stage. It follows the same three-route structure, and each repository documents its own responsibilities and deliberate boundaries:
 
