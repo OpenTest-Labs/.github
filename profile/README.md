@@ -49,7 +49,7 @@ The ecosystem moved from one all-in-one implementation to focused, contract-vers
 | Foundation era | A single implementation mixed platform services, device access, and test execution. | Superseded; its capabilities were extracted into the focused repositories. |
 | Domain split (2026-10) | Capabilities were extracted into focused repositories with explicit ownership and published contracts; source sharing was replaced by package versioning, and the test-case authoring surface froze at `OpenTest.Test.Case.Contracts` 1.0.0. | ADR-0002, ADR-0003, ADR-0004; ecosystem boundaries; enforced API lock. |
 | Test platform pair (2026-10 → 2026-11) | Test Control became the server-side authority for plans, recipes, Bench/TestCell, and admission; Test Runner became the on-bench executor and final decision point; Results, Delivery, and Studio took their own domains. | ADR-0003, ADR-0005; Control `Runner.Contracts`; Runner package loader and outbox. |
-| Agent era (2026-11) | Instruments Host exposed drivers to coding agents over MCP; BenchPilot, Test Workflow, and AITesting split conversational authoring from the shared deterministic workflow kernel. | Instruments Host approvals, grants, audit, MSI; Workflow kernel and `.bpkg`; AITesting plan phases. |
+| Agent era (2026-11) | Instruments Host exposed drivers to coding agents over MCP; BenchPilot, Test Workflow, and AITesting split conversational authoring from the shared deterministic workflow kernel. | Instruments Host approvals, grants, audit, installer; Workflow kernel and `.bpkg`; AITesting plan phases. |
 | Convergence (next) | Route B promotes into delivery only when its promotion criteria and boundary review pass; the workflow kernel becomes a composition option for the Runner, not a parallel decision owner. | BenchPilot promotion criteria; Workflow package plan. |
 
 ## Future planning
@@ -66,22 +66,28 @@ Planning is tracked per route and per repository; the table states direction, no
 
 ### Promotion criteria for the workflow route
 
-A labs route joins the delivery mainline only after its repository-level criteria are met and the cross-project boundary is reviewed in the organization architecture repository (`opentest.architecture`). BenchPilot currently requires: a stable full chain with a physical instrument for at least two weeks, operational capability filtering and token-budget measurement, a converged override list from real misclassification review, a maintained standards reference with quality gates, and a recheck of naming and Runner contract boundaries.
+A labs route joins the delivery mainline only after its repository-level criteria are met and the cross-project boundary is reviewed in the organization architecture repository (`opentest.architecture`). BenchPilot currently requires: a stable full chain with a physical instrument for at least two weeks, operational capability filtering and token-budget measurement, a converged override list from real misclassification review, a maintained engineering-standards reference with quality gates, and a recheck of naming and Runner contract boundaries.
 
 ## Repositories
 
-Every capability described above is its own repository with one domain owner. The organization's public entry point is:
+Every capability described above is its own repository with one domain owner. The organization's public entry point is `.github`; these repositories are also public today:
 
 | Public repository | What it holds |
 | --- | --- |
 | [`.github`](https://github.com/OpenTest-Labs/.github) | The organization profile, the organization's community health files, its repository templates, and the public brand assets — icon masters, production size sets, and device category icons — in [`assets/brand/`](https://github.com/OpenTest-Labs/.github/tree/master/assets/brand). |
+| [`opentest.architecture`](https://github.com/OpenTest-Labs/opentest.architecture) | Organization-level architecture: ecosystem boundaries, cross-project engineering rules, key decisions, and the delivery roadmap. |
+| [`opentest.identity`](https://github.com/OpenTest-Labs/opentest.identity) | Identity and authorization service: users, roles, permissions, and OpenID Connect. |
+| [`opentest.delivery`](https://github.com/OpenTest-Labs/opentest.delivery) | Package registration and immutable releases, artifact integrity, managed hosts, and deployment batches. |
+| [`opentest.test.control`](https://github.com/OpenTest-Labs/opentest.test.control) | Server-side test control plane: test plans, recipe releases, bench configuration, and admission. |
+| [`opentest.test.results`](https://github.com/OpenTest-Labs/opentest.test.results) | The results domain: run-result contracts, persistence, query, and export. |
+| [`opentest.test.studio`](https://github.com/OpenTest-Labs/opentest.test.studio) | The operator shell that composes Control, Delivery, Diagnostics, Results, and Identity. |
 
-Everything else in the ecosystem is private at this stage. It follows the same three-route structure, and each repository documents its own responsibilities and deliberate boundaries:
+The rest of the ecosystem is private at this stage. It follows the same three-route structure, and each repository documents its own responsibilities and deliberate boundaries:
 
 - **Route A · delivery mainline:** Identity, Diagnostics, Delivery, Instruments, Optics Path, Optics Transceiver and the CMIS analyzer, Algorithms, the Test Case SDK, Results, Control, Runner, Studio, and MES.
 - **Route B · conversational and plan-driven testing:** BenchPilot, Test Workflow, and AITesting, with the executable test-case demo set.
 - **Route C · instrument host:** the Instruments Host application, which mounts the Instruments drivers.
-- **Governance, knowledge, and assets:** the architecture repository, the standards knowledge base, and the shared development skills.
+- **Governance and knowledge:** the architecture repository, which carries the ecosystem boundaries, key decisions, and shared engineering rules, and the shared development skills.
 
 ## Tooling direction
 
@@ -107,10 +113,10 @@ These are planning directions, not released components. Their detailed scope, im
 
 - Durable, project-specific decisions belong in that repository's `docs/design/`, `docs/adr/`, and `docs/ledger/` records.
 - Decisions that affect more than one repository belong in `opentest.architecture`.
-- Shared engineering rules live in the versioned `opentest.standards` knowledge base; each maintained repository pins its adopted revision in `docs/standards-reference.md` and records any approved project-specific deviation in its ledger.
+- Shared engineering rules live in the organization architecture repository (`opentest.architecture`); each maintained repository pins the revision it adopts in `docs/standards-reference.md` and records any approved project-specific deviation in its ledger.
 - A cross-project capability should depend on published contracts or stable interfaces, not another repository's internal implementation details.
 - A labs route does not become a delivery route by usage; it joins the delivery mainline only through its promotion criteria and a reviewed boundary update in `opentest.architecture`.
-- Workspace layout and repository naming follow `opentest.standards` ADR-0001; published package identity rules follow ADR-0002 and ADR-0003.
+- Repository naming, workspace layout, and published package identity follow the architecture decisions recorded there.
 
 ## Brand
 
