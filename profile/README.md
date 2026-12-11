@@ -66,7 +66,7 @@ Planning is tracked per route and per repository; the table states direction, no
 
 ### Promotion criteria for the workflow route
 
-A labs route joins the delivery mainline only after its repository-level criteria are met and the cross-project boundary is reviewed in the organization architecture repository (`opentest.architecture`). BenchPilot currently requires: a stable full chain with a physical instrument for at least two weeks, operational capability filtering and token-budget measurement, a converged override list from real misclassification review, a maintained engineering-standards reference with quality gates, and a recheck of naming and Runner contract boundaries.
+A labs route joins the delivery mainline only after its repository-level criteria are met and the cross-project boundary is reviewed in the organization architecture repository. BenchPilot currently requires: a stable full chain with a physical instrument for at least two weeks, operational capability filtering and token-budget measurement, a converged override list from real misclassification review, a maintained engineering-standards reference with quality gates, and a recheck of naming and Runner contract boundaries.
 
 ## Repositories
 
@@ -87,7 +87,7 @@ The rest of the ecosystem is private at this stage. It follows the same three-ro
 
 Small, single-purpose developer and desktop tools normally live with the domain they explain or validate. Cross-domain orchestration, integrated regression, and system-level validation belong to the test platform pair: Test Control for plan and configuration authority, Test Runner for on-bench execution and final decisions. Delivery carries the package and deployment lifecycle that the pair consumes.
 
-The current sequence — record parity, delivery pipeline, Runner execution closure, MES implementation, and governance completion — is tracked in the testing-domain delivery roadmap in `opentest.architecture`. The labs route is tracked separately until it is promoted.
+The current sequence — record parity, delivery pipeline, Runner execution closure, MES implementation, and governance completion — is tracked in the testing-domain delivery roadmap in the organization architecture repository. The labs route is tracked separately until it is promoted.
 
 | Project | Planned focused tooling |
 | --- | --- |
@@ -106,10 +106,10 @@ These are planning directions, not released components. Their detailed scope, im
 ## Documentation and governance
 
 - Durable, project-specific decisions belong in that repository's `docs/design/`, `docs/adr/`, and `docs/ledger/` records.
-- Decisions that affect more than one repository belong in `opentest.architecture`.
-- Shared engineering rules live in the organization architecture repository (`opentest.architecture`); each maintained repository pins the revision it adopts in `docs/standards-reference.md` and records any approved project-specific deviation in its ledger.
+- Decisions that affect more than one repository belong in the organization architecture repository.
+- Shared engineering rules live in the organization architecture repository; each maintained repository pins the revision it adopts in `docs/standards-reference.md` and records any approved project-specific deviation in its ledger.
 - A cross-project capability should depend on published contracts or stable interfaces, not another repository's internal implementation details.
-- A labs route does not become a delivery route by usage; it joins the delivery mainline only through its promotion criteria and a reviewed boundary update in `opentest.architecture`.
+- A labs route does not become a delivery route by usage; it joins the delivery mainline only through its promotion criteria and a reviewed boundary update in the organization architecture repository.
 - Repository naming, workspace layout, and published package identity follow the architecture decisions recorded there.
 
 ## Brand
