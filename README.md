@@ -26,7 +26,7 @@ path is only read in this repository's context.
 - Keep this root README about the repository itself. Ecosystem content belongs
   in `profile/README.md`, so that it is written and reviewed only once.
 - Reference images with paths relative to `profile/`, for example
-  `./assets/opentest-org-three-routes.png`. An image that lives outside
+  `./assets/opentest-platform.png`. An image that lives outside
   `profile/` is referenced by its full raw URL so the organization page always
   renders it.
 - The organization profile is public. Do not add product secrets, private
