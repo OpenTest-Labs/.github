@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1228" viewBox="0 0 1600 1228"><rect width="100%" height="100%" fill="white"/>
+<text x="54" y="50.48" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="18" fill="#3042F4" text-anchor="start">OpenTest    /    ENGINEERING CAPABILITIES</text>
+<text x="1360" y="50.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="start">V1   /   2026-12-24</text>
+<text x="52" y="119.68" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="38" fill="#021331" text-anchor="start">Instrument capability roadmap</text>
+<text x="54" y="174.28" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="23" fill="#52637B" text-anchor="start">Discover supported operations and limits, trace calls, then replay recorded behavior offline.</text>
+<rect x="820" y="94" width="25" height="20" rx="4" fill="#EFF2F7"/>
+<text x="854" y="109.4" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="15" fill="#021331" text-anchor="start">Planned</text>
+<rect x="957" y="94" width="25" height="20" rx="4" fill="#CCDDFB"/>
+<text x="991" y="109.4" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="15" fill="#021331" text-anchor="start">Partial</text>
+<rect x="1094" y="94" width="25" height="20" rx="4" fill="#799EF1"/>
+<text x="1128" y="109.4" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="15" fill="#021331" text-anchor="start">Established</text>
+<rect x="1231" y="94" width="25" height="20" rx="4" fill="#2045B9"/>
+<text x="1265" y="109.4" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="15" fill="#021331" text-anchor="start">Mature</text>
+<rect x="1420" y="98" width="12" height="12" rx="6" fill="#FFAB20"/>
+<text x="1440" y="110.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="start">Priority</text>
+<text x="54" y="259.56" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="21" fill="#021331" text-anchor="start">Domain</text>
+<rect x="268" y="213" width="206" height="68" rx="7" fill="#F6F8FB"/>
+<text x="371" y="254.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#021331" text-anchor="middle">L1   Standardize</text>
+<rect x="482" y="213" width="206" height="68" rx="7" fill="#E8EDFF"/>
+<text x="585" y="254.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#3042F4" text-anchor="middle">L2   Discover</text>
+<rect x="696" y="213" width="206" height="68" rx="7" fill="#E8EDFF"/>
+<text x="799" y="254.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#3042F4" text-anchor="middle">L3   Observe</text>
+<rect x="910" y="213" width="206" height="68" rx="7" fill="#E8EDFF"/>
+<text x="1013" y="254.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#3042F4" text-anchor="middle">L4   Reproduce</text>
+<rect x="1124" y="213" width="206" height="68" rx="7" fill="#F6F8FB"/>
+<text x="1227" y="254.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#021331" text-anchor="middle">L5   Compose</text>
+<rect x="1338" y="213" width="206" height="68" rx="7" fill="#F6F8FB"/>
+<text x="1441" y="254.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#021331" text-anchor="middle">L6   Optimize</text>
+<text x="54" y="323.76" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="16" fill="#52637B" text-anchor="start">01</text>
+<text x="97" y="324.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#021331" text-anchor="start">Contracts</text>
+<rect x="268" y="290" width="206" height="56" rx="7" fill="#2045B9"/>
+<text x="371" y="324.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="white" text-anchor="middle">Interfaces</text>
+<rect x="482" y="290" width="206" height="56" rx="7" fill="#799EF1"/>
+<text x="585" y="324.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Inventory</text>
+<rect x="696" y="290" width="206" height="56" rx="7" fill="#799EF1"/>
+<text x="799" y="324.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Resolution</text>
+<rect x="910" y="290" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="1013" y="324.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Recheck</text>
+<rect x="1124" y="290" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="1227" y="324.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Composition</text>
+<rect x="1338" y="290" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1441" y="324.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Adaptation</text>
+<text x="54" y="387.76" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="16" fill="#52637B" text-anchor="start">02</text>
+<text x="97" y="388.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#021331" text-anchor="start">Operations</text>
+<rect x="268" y="354" width="206" height="56" rx="7" fill="#799EF1"/>
+<text x="371" y="388.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Definitions</text>
+<rect x="482" y="354" width="206" height="56" rx="7" fill="#799EF1"/>
+<text x="585" y="388.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Discovery</text>
+<rect x="666" y="362" width="12" height="12" rx="6" fill="#FFAB20"/>
+<rect x="696" y="354" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="799" y="388.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Call history</text>
+<rect x="910" y="354" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="1013" y="388.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Parameters</text>
+<rect x="1124" y="354" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="1227" y="388.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Matching</text>
+<rect x="1338" y="354" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1441" y="388.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Suggestions</text>
+<text x="54" y="451.76" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="16" fill="#52637B" text-anchor="start">03</text>
+<text x="97" y="452.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#021331" text-anchor="start">Constraints</text>
+<rect x="268" y="418" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="371" y="452.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Bounds</text>
+<rect x="482" y="418" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="585" y="452.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Model limits</text>
+<rect x="666" y="426" width="12" height="12" rx="6" fill="#FFAB20"/>
+<rect x="696" y="418" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="799" y="452.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Violations</text>
+<rect x="910" y="418" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1013" y="452.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Revalidation</text>
+<rect x="1124" y="418" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1227" y="452.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Filtering</text>
+<rect x="1338" y="418" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1441" y="452.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Selection</text>
+<text x="54" y="515.76" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="16" fill="#52637B" text-anchor="start">04</text>
+<text x="97" y="516.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#021331" text-anchor="start">Measurements</text>
+<rect x="268" y="482" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="371" y="516.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Units</text>
+<rect x="482" y="482" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="585" y="516.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Conditions</text>
+<rect x="666" y="490" width="12" height="12" rx="6" fill="#FFAB20"/>
+<rect x="696" y="482" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="799" y="516.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Context</text>
+<rect x="910" y="482" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="1013" y="516.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Snapshots</text>
+<rect x="1124" y="482" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1227" y="516.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Unit matching</text>
+<rect x="1338" y="482" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1441" y="516.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Bias detection</text>
+<text x="54" y="579.76" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="16" fill="#52637B" text-anchor="start">05</text>
+<text x="97" y="580.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#021331" text-anchor="start">Resources</text>
+<rect x="268" y="546" width="206" height="56" rx="7" fill="#2045B9"/>
+<text x="371" y="580.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="white" text-anchor="middle">Leases</text>
+<rect x="482" y="546" width="206" height="56" rx="7" fill="#799EF1"/>
+<text x="585" y="580.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Catalog</text>
+<rect x="696" y="546" width="206" height="56" rx="7" fill="#799EF1"/>
+<text x="799" y="580.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Occupancy</text>
+<rect x="910" y="546" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="1013" y="580.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Contention</text>
+<rect x="1124" y="546" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="1227" y="580.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Sharing</text>
+<rect x="1338" y="546" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1441" y="580.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Scheduling</text>
+<text x="54" y="643.76" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="16" fill="#52637B" text-anchor="start">06</text>
+<text x="97" y="644.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#021331" text-anchor="start">Tracing</text>
+<rect x="268" y="610" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="371" y="644.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Events</text>
+<rect x="482" y="610" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="585" y="644.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Call lookup</text>
+<rect x="696" y="610" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="799" y="644.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Waits and retries</text>
+<rect x="880" y="618" width="12" height="12" rx="6" fill="#FFAB20"/>
+<rect x="910" y="610" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1013" y="644.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Reproduction</text>
+<rect x="1124" y="610" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1227" y="644.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Correlation</text>
+<rect x="1338" y="610" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1441" y="644.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Timing</text>
+<text x="54" y="707.76" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="16" fill="#52637B" text-anchor="start">07</text>
+<text x="97" y="708.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#021331" text-anchor="start">Transport</text>
+<rect x="268" y="674" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="371" y="708.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Errors</text>
+<rect x="482" y="674" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="585" y="708.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Connections</text>
+<rect x="696" y="674" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="799" y="708.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Diagnostics</text>
+<rect x="910" y="674" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1013" y="708.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Fault replay</text>
+<rect x="1124" y="674" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1227" y="708.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Protocols</text>
+<rect x="1338" y="674" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1441" y="708.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Recovery</text>
+<text x="54" y="771.76" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="16" fill="#52637B" text-anchor="start">08</text>
+<text x="97" y="772.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#021331" text-anchor="start">Simulation</text>
+<rect x="268" y="738" width="206" height="56" rx="7" fill="#799EF1"/>
+<text x="371" y="772.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Mock contracts</text>
+<rect x="482" y="738" width="206" height="56" rx="7" fill="#799EF1"/>
+<text x="585" y="772.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Discovery</text>
+<rect x="696" y="738" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="799" y="772.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">State</text>
+<rect x="910" y="738" width="206" height="56" rx="7" fill="#799EF1"/>
+<text x="1013" y="772.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Repeatability</text>
+<rect x="1124" y="738" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="1227" y="772.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Virtual paths</text>
+<rect x="1338" y="738" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1441" y="772.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Calibration</text>
+<text x="54" y="835.76" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="16" fill="#52637B" text-anchor="start">09</text>
+<text x="97" y="836.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#021331" text-anchor="start">Recording</text>
+<rect x="268" y="802" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="371" y="836.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Format</text>
+<rect x="482" y="802" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="585" y="836.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Lookup</text>
+<rect x="696" y="802" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="799" y="836.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Sequence</text>
+<rect x="910" y="802" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1013" y="836.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Offline replay</text>
+<rect x="1094" y="810" width="12" height="12" rx="6" fill="#FFAB20"/>
+<rect x="1124" y="802" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1227" y="836.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Scenarios</text>
+<rect x="1338" y="802" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1441" y="836.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Variants</text>
+<text x="54" y="899.76" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="16" fill="#52637B" text-anchor="start">10</text>
+<text x="97" y="900.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#021331" text-anchor="start">AI tools</text>
+<rect x="268" y="866" width="206" height="56" rx="7" fill="#799EF1"/>
+<text x="371" y="900.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Tool contracts</text>
+<rect x="482" y="866" width="206" height="56" rx="7" fill="#799EF1"/>
+<text x="585" y="900.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">MCP discovery</text>
+<rect x="696" y="866" width="206" height="56" rx="7" fill="#799EF1"/>
+<text x="799" y="900.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Audit</text>
+<rect x="910" y="866" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="1013" y="900.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Request check</text>
+<rect x="1124" y="866" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="1227" y="900.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Tool chains</text>
+<rect x="1338" y="866" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1441" y="900.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Planning</text>
+<text x="54" y="963.76" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="16" fill="#52637B" text-anchor="start">11</text>
+<text x="97" y="964.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#021331" text-anchor="start">Approvals</text>
+<rect x="268" y="930" width="206" height="56" rx="7" fill="#799EF1"/>
+<text x="371" y="964.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Risk classes</text>
+<rect x="482" y="930" width="206" height="56" rx="7" fill="#799EF1"/>
+<text x="585" y="964.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Policies</text>
+<rect x="696" y="930" width="206" height="56" rx="7" fill="#799EF1"/>
+<text x="799" y="964.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Audit</text>
+<rect x="910" y="930" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="1013" y="964.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Review</text>
+<rect x="1124" y="930" width="206" height="56" rx="7" fill="#CCDDFB"/>
+<text x="1227" y="964.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#021331" text-anchor="middle">Permissions</text>
+<rect x="1338" y="930" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1441" y="964.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Risk alerts</text>
+<text x="54" y="1027.76" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="16" fill="#52637B" text-anchor="start">12</text>
+<text x="97" y="1028.84" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="19" fill="#021331" text-anchor="start">Coordination</text>
+<rect x="268" y="994" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="371" y="1028.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Intent</text>
+<rect x="482" y="994" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="585" y="1028.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Options</text>
+<rect x="696" y="994" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="799" y="1028.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Rationale</text>
+<rect x="910" y="994" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1013" y="1028.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Comparison</text>
+<rect x="1124" y="994" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1227" y="1028.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Feedback</text>
+<rect x="1338" y="994" width="206" height="56" rx="7" fill="#EFF2F7"/>
+<text x="1441" y="1028.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="middle">Tuning</text>
+<rect x="52" y="1078" width="1492" height="80" rx="10" fill="#021331"/>
+<text x="76" y="1125.2" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="20" fill="#A5BEFF" text-anchor="start">First study</text>
+<text x="253" y="1126.64" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="24" fill="white" text-anchor="start">Optical power</text>
+<text x="485" y="1125.56" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="21" fill="white" text-anchor="start">Find a meter   →   Check units and range   →   Trace retries   →   Replay without hardware</text>
+<text x="54" y="1198.12" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="17" fill="#52637B" text-anchor="start">Color shows implementation maturity. Orange dots mark priorities for validation. This assessment does not establish hardware qualification.</text>
+</svg>

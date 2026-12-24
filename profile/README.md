@@ -56,6 +56,8 @@ Our next goal is to let an engineer explain and reproduce a measurement away fro
 
 Once engineers can reproduce a result, we plan to explore combining capabilities across test procedures and comparing proposed optimizations in controlled experiments. The [roadmap and revision history](https://github.com/OpenTest-Labs/.github/blob/master/publications/README.md) explain the ratings and scope.
 
+The [instrument capability heatmap](https://github.com/OpenTest-Labs/.github/blob/master/publications/README.md#instrument-capabilities) follows the device layer from driver discovery to offline replay, starting with optical power measurement.
+
 ## Results and factory integration
 
 **Completed** describes execution. **Passed** describes the unit. Delivery status tells you which systems received the record. Whether the unit may move on depends on site rules and the required factory responses.
