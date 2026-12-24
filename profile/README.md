@@ -48,6 +48,14 @@ The operator can select a lane and move the cursor through the recorded sweep. T
 | Quality engineer | Find the run in Studio and export measurements and limits from Results to Excel. |
 | Integration engineer | Match factory receipts to the reports sent under the integration profile configured in Studio. |
 
+## Engineering roadmap
+
+Our next goal is to let an engineer explain and reproduce a measurement away from the bench. We plan to start with receiver sensitivity. An engineer should be able to find a compatible instrument and fitting method, see which bit error rate (BER) samples were excluded and why, then repeat the calculation offline without changing the original result.
+
+![OpenTest capability roadmap, with discovery, tracing and offline replay highlighted](https://raw.githubusercontent.com/OpenTest-Labs/.github/master/assets/materials/capability-heatmap/en/v1/OpenTest-Heatmap.png)
+
+Once engineers can reproduce a result, we plan to explore combining capabilities across test procedures and comparing proposed optimizations in controlled experiments. The [roadmap and revision history](https://github.com/OpenTest-Labs/.github/blob/master/publications/README.md) explain the ratings and scope.
+
 ## Results and factory integration
 
 **Completed** describes execution. **Passed** describes the unit. Delivery status tells you which systems received the record. Whether the unit may move on depends on site rules and the required factory responses.
